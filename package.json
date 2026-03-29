@@ -1,12 +1,21 @@
 {
   "name": "fin-opt-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Backend implementation for Finance Optimizer",
+  "main": "dist/index.js",
   "scripts": {
+    "build": "tsc",
+    "generate:types": "npx openapi-typescript ./specs/openapi.yaml -o ./src/domain/types/api.d.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "dependencies": {
+    "decimal.js": "^10.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "openapi-typescript": "^7.4.0",
+    "typescript": "^5.4.0"
+  },
   "author": "",
   "license": "ISC"
 }
